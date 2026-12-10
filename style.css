@@ -1,0 +1,13 @@
+body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ddd; padding: 10px; }
+th { background: #007bb8; color: white; }
+.col_number, .col_chkbox { text-align: center; }
+.summary { background: #eee; }
+#p3 { text-align: right; }
+.actions { text-align: right; margin-top: 12px; }
+.btn { display: inline-block; border: 0; padding: 8px 12px; color: white; text-decoration: none; cursor: pointer; font-size: 14px; }
+.add { background: #0a0; }
+.delete { background: #d00; }
+.console { background: #b8860b; }
+.cancel { background: #007bb8; }
